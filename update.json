@@ -1,9 +1,9 @@
 {
   "date": "2026-12-29",
-  "notes": "修复自动更新覆盖安装时加载 Python 运行库失败，同时包含 V1.0.5 的全部功能。\n一、核费与报告\n完善本期费用核对与客户、内部台账导出，明确区分已核实费用、待核金额以及历史记录。\n二、档案导入与主体核对\n新增导入预检及事务保护，区分检索词、申请人和权利人，避免不完整入档和误归属。\n三、批量修改档案状态\n选中多件商标或专利，可一次设置本地状态，支持自定义及批量恢复来源状态；原始法律状态和期限提醒不变。\n四、到期事项与采集状态\n独立处理同日不同事项，避免误关及误删；更清楚地提示采集结果、部分完成与失败状态。\n五、稳定性与数据保护\n改善多实例、异常档案和升级检查的处理，保留原有企业档案及操作流程。\n六、自动更新安装修复\n安装器重新初始化独立运行环境，避免沿用旧程序的临时目录；安装异常时保护原程序和档案。\n\n同时包含 V1.0.2–V1.0.4 的 Fovea 检索优化、国际专利来源、企业多选回收站及到期总览。请关闭工作台后按原路径覆盖安装，保留原有业务数据。",
-  "sha256": "0f6e8a073cb567eb8167db08958e171b88c16e62f00c9f33a4ed7089f1fdf320",
-  "size": 24138729,
-  "url": "https://github.com/a18827758855-boop/IP-Workbench-Releases/releases/download/v1.0.6/IP-Workbench_V1.0.6_Setup.exe",
+  "notes": "V1.0.6 同版本修订版（推荐下载安装）：新增离线历史版本入口，保留原版的全部功能及修复。已安装原版 V1.0.6 的用户请手动覆盖安装；更旧版本将自动获取此修订包。\n\n一、核费与报告\n完善本期费用核对与客户、内部台账导出，明确区分已核实费用、待核金额以及历史记录。\n二、档案导入与主体核对\n新增导入预检及事务保护，区分检索词、申请人和权利人，避免不完整入档和误归属。\n三、批量修改档案状态\n选中多件商标或专利，可一次设置本地状态，支持自定义及批量恢复来源状态；原始法律状态和期限提醒不变。\n四、到期事项与采集状态\n独立处理同日不同事项，避免误关及误删；更清楚地提示采集结果、部分完成与失败状态。\n五、稳定性与数据保护\n改善多实例、异常档案和升级检查的处理，保留原有企业档案及操作流程。\n六、自动更新安装修复\n安装器重新初始化独立运行环境，避免沿用旧程序的临时目录；安装异常时保护原程序和档案。\n七、新增历史版本查看\n点击本公告底部或关于软件中的查看历史版本，即可离线了解每个版本新增功能和修复。\n\n旧安装包保留；请关闭工作台并沿用原程序与数据目录。",
+  "sha256": "885ba6a613f7e45d80955610c5a147d6193501b63707b7ce00c6f385819fe311",
+  "size": 24140077,
+  "url": "https://github.com/a18827758855-boop/IP-Workbench-Releases/releases/download/v1.0.6/IP-Workbench_V1.0.6_Rev2_Setup.exe",
   "version": "1.0.6",
-  "signature": "ZgAkOKg5Fl5OmH6CeCMCsqj/bf8jBhFdHp296eVIlKP3KDxIgN0y+zscLI2j4aGHqjQCsCiPBHDb8nGrDZKEPZa6SUti+btxkwvmyi6CFm+Cq8FlIQIei+mFmc7tRl+UMV6WBOIivgJ9fxSS2IGIOOVNRdZnY6HHUPrWBb4yFR5nwm8sXWcZrEA5hczBJ05UCOzZWNlSn3NRTBB+uCrfhzuijmQG2MPxUjuNR7wO02acS0CqhQm+f5RpNI+4mHSRdjiNsYhZ2ptm2l4EbX4m8nK2d9HHNIbeJdxlhaWzbmB5HPD2Axc5JXVYOW79qg/5foMqkjS/n7Vwwj7Ud67gx9hP51STZ1YTpn/ct0UavLjVYG8T+hMz4bjEDidIZ3PkTwhJ+5rM5Z6Hv2TeapJyCXTUFrW0w0SLCTyGr6+Gw84PH9RjwezPSLxjBowsmxuk7ihrIM6mYED0Ct0RVA4NGQhL2blVH4fE7aAag7eDX9oSmaHv6+JXnkhf6RokZfn5"
+  "signature": "lZYk9zjweek8plVYCAHc9Pkv0AtCEjO/Qjwj/9L3lLYVmWegGxxUXJx/rGLyd4Oc1CI4mXKvrG2wGLQi5+TReQ0TPvUnTxldFDqgtZ3e2m0sygWB4LJn+D2E+K0PPhtbbXBUADk6FhfzULyb8asXtuldVxOEKKs6z7hTXHDNk0SkCRAdISZr4b1ucbSMRasBf3MjGpANqOqCza0txpq9V/Zd9AocpryIfDyHLo0IO6pVACQFlmzZRWDL3V/iySSnXBDAD7SAhw/TOUq3DtDO+huHjEBGKMPbVVPB8OYaRs0a8m1Igc5q2Sl83ak2+8jqisIG1AfNkWiybgSmCHroYMy01RuwLhJgGlpbE6OoeFkDIDg4naDZz6MlebvXFrbFwtLdbaXC6jAbuThIXbWQgv6vrfYjUjebWUTTqrqsRF14jjxql+zaCvC0oXTdIB6sesG5ZYBxE1S3XojX7vnAO9pb2eeRhLQ3zotJhNjIcCVsx5rjT1LOCUni9q79pEEB"
 }
