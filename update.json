@@ -1,9 +1,9 @@
 {
   "date": "2026-12-29",
-  "notes": "V1.0.6 同版本修订版（推荐下载安装）：新增离线历史版本入口，保留原版的全部功能及修复。已安装原版 V1.0.6 的用户请手动覆盖安装；更旧版本将自动获取此修订包。\n\n一、核费与报告\n完善本期费用核对与客户、内部台账导出，明确区分已核实费用、待核金额以及历史记录。\n二、档案导入与主体核对\n新增导入预检及事务保护，区分检索词、申请人和权利人，避免不完整入档和误归属。\n三、批量修改档案状态\n选中多件商标或专利，可一次设置本地状态，支持自定义及批量恢复来源状态；原始法律状态和期限提醒不变。\n四、到期事项与采集状态\n独立处理同日不同事项，避免误关及误删；更清楚地提示采集结果、部分完成与失败状态。\n五、稳定性与数据保护\n改善多实例、异常档案和升级检查的处理，保留原有企业档案及操作流程。\n六、自动更新安装修复\n安装器重新初始化独立运行环境，避免沿用旧程序的临时目录；安装异常时保护原程序和档案。\n七、新增历史版本查看\n点击本公告底部或关于软件中的查看历史版本，即可离线了解每个版本新增功能和修复。\n\n旧安装包保留；请关闭工作台并沿用原程序与数据目录。",
-  "sha256": "885ba6a613f7e45d80955610c5a147d6193501b63707b7ce00c6f385819fe311",
-  "size": 24140077,
-  "url": "https://github.com/a18827758855-boop/IP-Workbench-Releases/releases/download/v1.0.6/IP-Workbench_V1.0.6_Rev2_Setup.exe",
-  "version": "1.0.6",
-  "signature": "lZYk9zjweek8plVYCAHc9Pkv0AtCEjO/Qjwj/9L3lLYVmWegGxxUXJx/rGLyd4Oc1CI4mXKvrG2wGLQi5+TReQ0TPvUnTxldFDqgtZ3e2m0sygWB4LJn+D2E+K0PPhtbbXBUADk6FhfzULyb8asXtuldVxOEKKs6z7hTXHDNk0SkCRAdISZr4b1ucbSMRasBf3MjGpANqOqCza0txpq9V/Zd9AocpryIfDyHLo0IO6pVACQFlmzZRWDL3V/iySSnXBDAD7SAhw/TOUq3DtDO+huHjEBGKMPbVVPB8OYaRs0a8m1Igc5q2Sl83ak2+8jqisIG1AfNkWiybgSmCHroYMy01RuwLhJgGlpbE6OoeFkDIDg4naDZz6MlebvXFrbFwtLdbaXC6jAbuThIXbWQgv6vrfYjUjebWUTTqrqsRF14jjxql+zaCvC0oXTdIB6sesG5ZYBxE1S3XojX7vnAO9pb2eeRhLQ3zotJhNjIcCVsx5rjT1LOCUni9q79pEEB"
+  "notes": "V1.1.0：到期事项批量处理、增量检索变化对比、自定义导出字段、Gitee 国内备用更新源；一次展示 V1.0.5、V1.0.6、V1.1.0 改动。",
+  "sha256": "d5ae7eff24db208f7bd42b8af951ff16727ef66718cb73f7af08404a5cf572bc",
+  "size": 24167605,
+  "url": "https://github.com/a18827758855-boop/IP-Workbench-Releases/releases/download/v1.1.0/IP-Workbench_V1.1.0_Setup.exe",
+  "version": "1.1.0",
+  "signature": "TiHEaRa3mCG0SeAyAJ+57Glp07W/mv8EGBuxGJq0X+FnON8m1Y+IhRpk+rIlrjACLO8IA3HmgRoMF9hJOEr08yapYZzyuAs66OOzV8C46dw7tU2O87F+cHWDgUbyBucHNNWbrXrpSxCP6x0L7nVDL3yf7cxEuuK2GiEsH6fnzI/cR3e1sYM0alZz6c3mtqTRHbWNwF9BxnPqieBL6S5WLPN1+xsWPNShqxslhgRNMOBzVj4/KHlQ/Dy1nsrLabA8xLUsOM0toytmg8IDwIfta9oVXUM7dyfLA/Sqe3s9wBSlTDAD43Y/AfzgKHeP5JcjGT4gjW9nH+g4dBcjN+w+7wTN09h1ivhDQTrJ+yU46Xcfuf/MqJYVeez2OD4EsNxHoafECdFJ83qoUG4YsLATNlPeOA6QcK/JDd0/FMYLHiQaXGQuA6413hh05pfIZhTfHVQmcwpg29/8KWpmm2fkASzK6ldLZOYNc6BBAKT0p8n44INNLbavpGNNoeiny8qJ"
 }
