@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-26",
-  "notes": "修复手动删除安装目录后无法重装的问题。支持沿用独立档案或另选路径。恢复知产工作台标识，优化 Zhang Hao 签名显示。请先关闭工作台再安装。",
-  "sha256": "27e79a76eca9d7970a8f9cb02a19fa76565070c4b76b77accd31904e98bc5d1f",
-  "size": 23381343,
-  "url": "https://github.com/a18827758855-boop/IP-Workbench-Releases/releases/download/v1.0.1/IP-Workbench_V1.0.1_Setup.exe",
-  "version": "1.0.1",
-  "signature": "hrUt26NthFb7H3j5qLcFIArosfcMjf0oVqhE0mwL77nRMZ8zdRWphGf7UL+izVrMKE20pAKqrLxTryTAL0uqTkevIvdIcvPpaNgeHweN1RPIxOEgqGFladUrrsFdk1wqrxHvJvaYOmyStBccTDk29IheNT1oSea/NXhegibxcmdVSXVtzt4hjtO/+jgKYx0tmU8sfaqoDeWEpkVwt+0klz0BJa0ZvSZYC46XxPx9A+7fNg/885CDCgMcYnCPOhafGZ1OfJjnCzyw9kYWQ++5LRYJzOnVr0eP6M/3H7tV9CDA3RAIxJxjrUaB5TskW39Rt+5M4sChOoqgjfD1dzZEnv30T+7bV7Qteu/CN6KLsVCyTJ7HfPgUPA7gPFV3zMGBcwFIKIw8cXTJSkOD5xHNNAIsWwunMU4z/kdockUoCVJxlTZfsPVs1q3mJbvgeKjjV24/bOz3Byff1S+AYuBZ3rnfCLGufLNO7F8y5fgy3UZp65UgNu0usuND745l1zRe"
+  "date": "2026-12-29",
+  "notes": "修复自动更新覆盖安装时加载 Python 运行库失败，同时包含 V1.0.5 的全部功能。\n一、核费与报告\n完善本期费用核对与客户、内部台账导出，明确区分已核实费用、待核金额以及历史记录。\n二、档案导入与主体核对\n新增导入预检及事务保护，区分检索词、申请人和权利人，避免不完整入档和误归属。\n三、批量修改档案状态\n选中多件商标或专利，可一次设置本地状态，支持自定义及批量恢复来源状态；原始法律状态和期限提醒不变。\n四、到期事项与采集状态\n独立处理同日不同事项，避免误关及误删；更清楚地提示采集结果、部分完成与失败状态。\n五、稳定性与数据保护\n改善多实例、异常档案和升级检查的处理，保留原有企业档案及操作流程。\n六、自动更新安装修复\n安装器重新初始化独立运行环境，避免沿用旧程序的临时目录；安装异常时保护原程序和档案。\n\n同时包含 V1.0.2–V1.0.4 的 Fovea 检索优化、国际专利来源、企业多选回收站及到期总览。请关闭工作台后按原路径覆盖安装，保留原有业务数据。",
+  "sha256": "0f6e8a073cb567eb8167db08958e171b88c16e62f00c9f33a4ed7089f1fdf320",
+  "size": 24138729,
+  "url": "https://github.com/a18827758855-boop/IP-Workbench-Releases/releases/download/v1.0.6/IP-Workbench_V1.0.6_Setup.exe",
+  "version": "1.0.6",
+  "signature": "ZgAkOKg5Fl5OmH6CeCMCsqj/bf8jBhFdHp296eVIlKP3KDxIgN0y+zscLI2j4aGHqjQCsCiPBHDb8nGrDZKEPZa6SUti+btxkwvmyi6CFm+Cq8FlIQIei+mFmc7tRl+UMV6WBOIivgJ9fxSS2IGIOOVNRdZnY6HHUPrWBb4yFR5nwm8sXWcZrEA5hczBJ05UCOzZWNlSn3NRTBB+uCrfhzuijmQG2MPxUjuNR7wO02acS0CqhQm+f5RpNI+4mHSRdjiNsYhZ2ptm2l4EbX4m8nK2d9HHNIbeJdxlhaWzbmB5HPD2Axc5JXVYOW79qg/5foMqkjS/n7Vwwj7Ud67gx9hP51STZ1YTpn/ct0UavLjVYG8T+hMz4bjEDidIZ3PkTwhJ+5rM5Z6Hv2TeapJyCXTUFrW0w0SLCTyGr6+Gw84PH9RjwezPSLxjBowsmxuk7ihrIM6mYED0Ct0RVA4NGQhL2blVH4fE7aAag7eDX9oSmaHv6+JXnkhf6RokZfn5"
 }
