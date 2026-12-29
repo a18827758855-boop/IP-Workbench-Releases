@@ -1,9 +1,9 @@
 {
   "date": "2026-12-29",
-  "notes": "V1.1.0：到期事项批量处理、增量检索变化对比、自定义导出字段、Gitee 国内备用更新源；一次展示 V1.0.5、V1.0.6、V1.1.0 改动。",
-  "sha256": "d5ae7eff24db208f7bd42b8af951ff16727ef66718cb73f7af08404a5cf572bc",
-  "size": 24167605,
-  "url": "https://github.com/a18827758855-boop/IP-Workbench-Releases/releases/download/v1.1.0/IP-Workbench_V1.1.0_Setup.exe",
-  "version": "1.1.0",
-  "signature": "TiHEaRa3mCG0SeAyAJ+57Glp07W/mv8EGBuxGJq0X+FnON8m1Y+IhRpk+rIlrjACLO8IA3HmgRoMF9hJOEr08yapYZzyuAs66OOzV8C46dw7tU2O87F+cHWDgUbyBucHNNWbrXrpSxCP6x0L7nVDL3yf7cxEuuK2GiEsH6fnzI/cR3e1sYM0alZz6c3mtqTRHbWNwF9BxnPqieBL6S5WLPN1+xsWPNShqxslhgRNMOBzVj4/KHlQ/Dy1nsrLabA8xLUsOM0toytmg8IDwIfta9oVXUM7dyfLA/Sqe3s9wBSlTDAD43Y/AfzgKHeP5JcjGT4gjW9nH+g4dBcjN+w+7wTN09h1ivhDQTrJ+yU46Xcfuf/MqJYVeez2OD4EsNxHoafECdFJ83qoUG4YsLATNlPeOA6QcK/JDd0/FMYLHiQaXGQuA6413hh05pfIZhTfHVQmcwpg29/8KWpmm2fkASzK6ldLZOYNc6BBAKT0p8n44INNLbavpGNNoeiny8qJ"
+  "notes": "V1.2.0：企业曾用名手动管理、连续一键检索及 Excel 批量任务队列、四路独立采集、同企业归档及数据迁移保护。",
+  "sha256": "4f7283b3e7c85f2c6d37f4c7ad33e1b1eab150f2ed8dbf178ffa545bb5d85b4c",
+  "size": 24185888,
+  "url": "https://github.com/a18827758855-boop/IP-Workbench-Releases/releases/download/v1.2.0/IP-Workbench_V1.2.0_Setup.exe",
+  "version": "1.2.0",
+  "signature": "gblqnWc3bSw4qp3M1ygHe2NlTwBnLwED2kHtr1FwjUtiKIDn9YcHbB3YF+rGCEcoy9gENnPR78ZVcw4f40QM7y+zcNOPSG9msdM4zjL9filOhYzKc8e8ez/E2V7CWpPgWldRY/tM152wu4TtbsMfwjrwWuOZd7d+k1g3T6VGaN7eirP1bk2lhxxjrDKAo5QvrNazgzzYCXu8qCIqY8s4C+oP2W7bfOL47h1I1EbvqfQe/Tn4Nkp/vhyjKg3VTRnwv3iqv4EkGywrWC7k9G63S5S3iW9Fmdpp8ZSWpcfedBnwcauoV9f7j/wWdVQbVX+fqLrUgxSeO92Y0Bj4exQRR4oT6oUe7DOll0eEWczzbWxhTeaA8SSqwBTyIoQBRSM7e3CsyCdpy0NBG6TC4naelHwF+H28/BrwgwEtEbUSHFTxgwfJbuFxYhjEkCz8LE4w3hy0/Xw7dxekwt5XakAB3mTD3O7uf7GL0Gj32uHHiRRGeDmxz+xjPXgSTFisZtse"
 }
